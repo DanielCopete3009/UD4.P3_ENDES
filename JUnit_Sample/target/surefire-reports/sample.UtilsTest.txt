@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: sample.UtilsTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.048 s <<< FAILURE! -- in sample.UtilsTest
+sample.UtilsTest.testConcatWords -- Time elapsed: 0.004 s <<< ERROR!
+java.lang.NullPointerException: Cannot read the array length because "<local2>" is null
+	at sample.Utils.concatWords(Utils.java:22)
+	at sample.UtilsTest.testConcatWords(UtilsTest.java:10)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+
